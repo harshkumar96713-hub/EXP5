@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Font Awesome Product Filter</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="container py-4">
+
+<h1 class="text-center mb-4">Product List</h1>
+
+<div class="text-center mb-4">
+    <select id="categoryFilter" class="form-select w-auto mx-auto">
+        <option value="all">All</option>
+        <option value="shoes">Shoes</option>
+        <option value="shirts">Shirts</option>
+        <option value="gadgets">Gadgets</option>
+    </select>
+</div>
+<div class="row" id="productContainer">
+    <div class="col-md-3 col-sm-6 mb-4 product" data-category="shoes">
+        <div class="card product-card p-3 text-center">
+            <i class="fas fa-shoe-prints product-icon"></i>
+            <h5 class="card-title">Running Shoes</h5>
+            <p class="text-muted">Shoes</p>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6 mb-4 product" data-category="shirts">
+        <div class="card product-card p-3 text-center">
+            <i class="fas fa-shirt product-icon"></i>
+            <h5 class="card-title">Casual Shirt</h5>
+            <p class="text-muted">Shirts</p>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6 mb-4 product" data-category="gadgets">
+        <div class="card product-card p-3 text-center">
+            <i class="fas fa-clock product-icon"></i>
+            <h5 class="card-title">Smartwatch</h5>
+            <p class="text-muted">Gadgets</p>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6 mb-4 product" data-category="shoes">
+        <div class="card product-card p-3 text-center">
+            <i class="fas fa-socks product-icon"></i>
+            <h5 class="card-title">Formal Shoes</h5>
+            <p class="text-muted">Shoes</p>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6 mb-4 product" data-category="shirts">
+        <div class="card product-card p-3 text-center">
+            <i class="fas fa-user-tie product-icon"></i>
+            <h5 class="card-title">T-Shirt</h5>
+            <p class="text-muted">Shirts</p>
+        </div>
+    </div>
+    <div class="col-md-3 col-sm-6 mb-4 product" data-category="gadgets">
+        <div class="card product-card p-3 text-center">
+            <i class="fas fa-headphones product-icon"></i>
+            <h5 class="card-title">Wireless Earbuds</h5>
+            <p class="text-muted">Gadgets</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
